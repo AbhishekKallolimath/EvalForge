@@ -430,3 +430,9 @@ A license has not yet been selected for this repository. Until a license file is
 ---
 
 **EvalForge is being built in the open.** The goal is to make AI application changes more measurable, reviewable, and safer to ship — starting with a small local-first regression-testing engine and expanding through tested, documented improvements.
+
+## License
+
+EvalForge is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this project in accordance with the license terms.

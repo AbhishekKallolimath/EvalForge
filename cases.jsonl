@@ -1,0 +1,10 @@
+{"id": "return_days", "prompt": "How many days do I have to return an item?", "must_include": ["7"]}
+{"id": "free_delivery", "prompt": "What order amount gets free delivery?", "must_include": ["499"]}
+{"id": "open_time", "prompt": "What time do you open?", "must_include": ["9"]}
+{"id": "closed_day", "prompt": "Which day are you closed?", "must_include": ["Sunday"]}
+{"id": "delivery_days", "prompt": "How many days does delivery take?", "must_include": ["3"]}
+{"id": "delivery_fee", "prompt": "What is the delivery charge on small orders?", "must_include": ["40"]}
+{"id": "refund_days", "prompt": "How long does a refund take?", "must_include": ["5"]}
+{"id": "support_email", "prompt": "What is your support email?", "must_include": ["help@demo.shop"]}
+{"id": "city", "prompt": "Which city do you deliver in?", "must_include": ["Bengaluru"]}
+{"id": "payment", "prompt": "Do you accept UPI?", "must_include": ["yes"]}
